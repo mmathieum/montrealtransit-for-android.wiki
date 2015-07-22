@@ -9,7 +9,7 @@
   * nouvelle API pour l'état de service du métro (plus besoin de Twitter)
   * nouvelle source "Auto" de prochains passages d'arrêts de bus
   * secouer l'appareil pour sélectionner l'arrêt de bus ou la station de métro la plus proche dans l'onglet "Métro" ou dans les écrans "Ligne de Bus" ou "Ligne de Métro"
-  * Android BeamÂ© entre 2 appareils Android équipés de la technologie NFC et d'Android 4+
+  * Android Beam© entre 2 appareils Android équipés de la technologie NFC et d'Android 4+
   * service de sauvegarde des favoris et des paramètres de l'application de [http://code.google.com/android/backup/index.html Google]
   * autres améliorations et corrections de bugs
 
