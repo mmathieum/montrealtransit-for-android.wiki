@@ -61,3 +61,5 @@ Ce tableau montre *tous* les revenus générés par l'application.
 _Les revenus de l'Android Market n'incluent pas les 30% de Google._
 
 _Les revenus de PayPal n'incluent pas les frais de transaction._
+
+_This page is also available [in English](https://github.com/mmathieum/montrealtransit-for-android/wiki/Revenues)._
