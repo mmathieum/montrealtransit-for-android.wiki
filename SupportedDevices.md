@@ -54,4 +54,4 @@ We think that covers pretty much all Android devices in the market.
 | 2010             | Videotron   | Motorola         | Spice    | ?                   | ?                   | MOTOBLUR UI |
 | 2011             | N/A         | `*`              | `*`      | 2.1                 | 2.2?                | Google TV UI |
 
-_Cette page est également disponible [en français](http://code.google.com/p/montrealtransit-for-android/wiki/SupportedDevices?wl=fr) mais votre navigateur est configuré pour afficher la version en anglais._
+_Cette page est également disponible [en français](https://github.com/mmathieum/montrealtransit-for-android/wiki/SupportedDevicesFr)._
