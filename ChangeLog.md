@@ -156,7 +156,7 @@
   * 1.0 ([r171](https://code.google.com/p/montrealtransit-for-android/source/detail?r=171))
     * initial Market release
 
-_Cette page est également disponible [en français](https://github.com/mmathieum/montrealtransit-for-android/wiki/ChangeLogFr) mais votre navigateur est configuré pour afficher la version en anglais._
+_Cette page est également disponible [en français](https://github.com/mmathieum/montrealtransit-for-android/wiki/ChangeLogFr)._
 
 
 ---
