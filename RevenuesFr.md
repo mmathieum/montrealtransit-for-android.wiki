@@ -56,7 +56,8 @@ Ce tableau montre *tous* les revenus générés par l'application.
 | Avril-2015 | 2.66               | 89.35     | 0          | **92.01** |
 | Mai-2015  | 4.30               | 92.53     | 0          | **96.73** |
 | Juin-2015 | 0.00               | 111.32    | 0          | **111.32** |
-| **TOTAL** | **524.16**         | **3,599.11** | **5.22**   | **4,128.49** |
+| Juillet-2015 | 0.00               | 71.70    | 0          | **71.70** |
+| **TOTAL** | **524.16**         | **3,670.81** | **5.22**   | **4,200.19** |
 
 _Les revenus de l'Android Market n'incluent pas les 30% de Google._
 
