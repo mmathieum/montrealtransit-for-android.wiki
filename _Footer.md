@@ -1,0 +1,1 @@
+<img width="2%" height="2%" src="https://raw.githubusercontent.com/mmathieum/montrealtransit-for-android/master/market/hi-res-app-icon.png"/> MonTransit (OLD) / MonTransit (ANCIEN)
