@@ -1,7 +1,7 @@
-Looking for the **NEW** MonTransit wiki? 
+Looking for the **NEW** MonTransit wiki?  
 https://github.com/mtransitapps/mtransit-for-android/wiki
 
-À la recherche du wiki du **NOUVEAU** MonTransit ? 
+À la recherche du wiki du **NOUVEAU** MonTransit ?  
 https://github.com/mtransitapps/mtransit-for-android/wiki
 
 ---
