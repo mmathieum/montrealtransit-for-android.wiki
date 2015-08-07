@@ -13,4 +13,4 @@
   * [2013](2013) ([FR](2013Fr))
   * [2014](2014) ([FR](2014Fr))
 
-[**NEW** MonTransit wiki](https://github.com/mtransitapps)
+[**NEW** MonTransit wiki](https://github.com/mtransitapps/mtransit-for-android/wiki)
