@@ -78,6 +78,6 @@ _Les revenus de l'Android Market n'incluent pas les 30% de Google._
 
 _Les revenus de PayPal n'incluent pas les frais de transaction._
 
-Les revenues du nouveau MonTransit sont disponibles [ici](https://github.com/mtransitapps/mtransit-for-android/wiki/Revenues).
+Les revenues du nouveau MonTransit sont disponibles [ici](https://github.com/mtransitapps/mtransit-for-android/wiki/RevenuesFr).
 
 _This page is also available [in English](https://github.com/mmathieum/montrealtransit-for-android/wiki/Revenues)._
