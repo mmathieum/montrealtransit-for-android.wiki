@@ -75,7 +75,19 @@ Ce tableau montre *tous* les revenus générés par l'application.
 | Novembre-2015  |     CA$0.00     |      CA$66.01   |     CA$0.00   |    **CA$66.01** |
 | Décembre-2015  |     CA$0.00     |      CA$71.54   |     CA$0.00   |    **CA$71.54** |
 | Janvier-2016   |     CA$0.00     |      CA$35.06   |     CA$0.00   |    **CA$35.06** |
-| **TOTAL**      | **CA$530.46**   | **CA$4,068.23** |   **CA$5.22** | **CA$4,603.91** |
+| Février-2016   |     CA$0.00     |      CA$45.05   |     CA$0.00   |    **CA$45.05** |
+| Mars-2016      |     CA$0.00     |      CA$65.80   |     CA$0.00   |    **CA$65.80** |
+| Avril-2016     |     CA$2.10     |      CA$52.80   |     CA$0.00   |    **CA$54.90** |
+| Mai-2016       |     CA$0.00     |      CA$38.42   |     CA$0.00   |    **CA$38.42** |
+| Juin-2016      |     CA$0.00     |      CA$50.31   |     CA$0.00   |    **CA$50.31** |
+| Juillet-2016   |     CA$0.00     |      CA$37.83   |     CA$0.00   |    **CA$37.83** |
+| Août-2016      |     CA$0.00     |      CA$35.89   |     CA$0.00   |    **CA$35.89** |
+| Septembre-2016 |     CA$0.00     |      CA$29.92   |     CA$0.00   |    **CA$29.92** |
+| Octobre-2016   |     CA$0.00     |      CA$40.27   |     CA$0.00   |    **CA$40.27** |
+| Novembre-2016  |     CA$0.00     |      CA$50.95   |     CA$0.00   |    **CA$50.95** |
+| Décembre-2016  |     CA$0.00     |      CA$52.67   |     CA$0.00   |    **CA$52.67** |
+| **TOTAL**      | **CA$532.56**   | **CA$4,568.14** |   **CA$5.22** | **CA$5,105.92** |
+
 
 _Les revenus de l'Android Market n'incluent pas les 30% de Google._
 
