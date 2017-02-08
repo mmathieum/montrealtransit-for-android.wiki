@@ -11,10 +11,10 @@ This privacy policy does not cover third parties apps, products, services or web
 
 3. Information collected
 This app anonymously tracks and reports user's activity to third party services (such as Google Analytics):
-- device location (city-level precision) 
-- user interactions (such as screens displayed, buttons clicks)
-- user preferences (such as distance unit)
-- bugs and crashes
+ - device location (city-level precision) 
+ - user interactions (such as screens displayed, buttons clicks)
+ - user preferences (such as distance unit)
+ - bugs and crashes
 
 4. Information usage
 The information collected by this mobile application might be used by third party services (such as Google).
@@ -22,11 +22,11 @@ The information collected is used to improve this mobile application based on th
 
 5. Users' choice
 Users can disable part of the collection of information by: 
-- paying to remove advertising from this app
-- disabling the device app backup service
+ - paying to remove advertising from this app
+ - disabling the device app backup service
 Users can disable entirely the collection of information by:
-- downloading the source code of this mobile application and disabling the code responsible for the collection of information
-- uninstalling this mobile application
+ - downloading the source code of this mobile application and disabling the code responsible for the collection of information
+ - uninstalling this mobile application
 
 6. Information sent to third parties
 No user information is disclosed directly to third parties.
