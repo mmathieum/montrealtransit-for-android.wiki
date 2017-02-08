@@ -1,26 +1,27 @@
 # Privacy Policy #
 
 Mathieu Méa ("I", "my", "me", "developer") originally developed this old version of the mobile application "MonTransit" ("this app").
-The new version for the mobile application "MonTransit" is now develop by MTransit Apps.
 
-1. Consent
+_The new version for the mobile application "MonTransit" is now developed by "MTransit Apps"._
+
+## 1. Consent
 By downloading, installing and using this old version of the mobile application "MonTransit", the user accepts the terms and conditions described of this Privacy Policy.
 
-2. Scope
+## 2. Scope
 This privacy policy does not cover third parties apps, products, services or websites contained inside this mobile application (such as Google Mobile Ads).
 
-3. Information collected
+## 3. Information collected
 This app anonymously tracks and reports user's activity to third party services (such as Google Analytics):
  - device location (city-level precision) 
  - user interactions (such as screens displayed, buttons clicks)
  - user preferences (such as distance unit)
  - bugs and crashes
 
-4. Information usage
+## 4. Information usage
 The information collected by this mobile application might be used by third party services (such as Google).
 The information collected is used to improve this mobile application based on the usage of this mobile application by users.
 
-5. Users' choice
+## 5. Users' choice 
 Users can disable part of the collection of information by: 
  - paying to remove advertising from this app
  - disabling the device app backup service
@@ -28,23 +29,23 @@ Users can disable entirely the collection of information by:
  - downloading the source code of this mobile application and disabling the code responsible for the collection of information
  - uninstalling this mobile application
 
-6. Information sent to third parties
+## 6. Information sent to third parties
 No user information is disclosed directly to third parties.
 
-7. Security
+## 7. Security
 The collected information is stored in third parties services (such as Google Analytics).
 Only Google Accounts with 2-Step Verification or strong passwords have access to this data.
 
-8. Information retention
+## 8. Information retention
 Collected information is retained in third party services for as long as possible.
 
-9. Information access and removal
+## 9. Information access and removal
 It's currently not possible to access or remove collected information since it's not possible to identify a specific user information.
 
-10. Updates
+## 10. Updates
 This privacy policy might be updated as frequently as necessary.
 
-11. Contact
+## 11. Contact
 For questions about this privacy policy, please send an email to: montrealtransit+privacypolicy@gmail.com.
 
 _Cette page est également disponible [en français](https://github.com/mmathieum/montrealtransit-for-android/wiki/PrivacyPolicyFr)._
