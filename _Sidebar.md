@@ -14,4 +14,6 @@
   * [2014](2014) ([FR](2014Fr))
   * [2015](2015) ([FR](2015Fr))
 
+* [Privacy Policy](PrivacyPolicy) ([FR](PrivacyPolicyFr))
+
 [**NEW** MonTransit wiki](https://github.com/mtransitapps/mtransit-for-android/wiki)
