@@ -9,7 +9,7 @@ By downloading, installing and using this old version of the mobile application 
 2. Scope
 This privacy policy does not cover third parties apps, products, services or websites contained inside this mobile application (such as Google Mobile Ads).
 
-3.Information collected
+3. Information collected
 This app anonymously tracks and reports user's activity to third party services (such as Google Analytics):
 - device location (city-level precision) 
 - user interactions (such as screens displayed, buttons clicks)
