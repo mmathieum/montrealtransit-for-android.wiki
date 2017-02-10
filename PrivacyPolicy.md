@@ -2,7 +2,7 @@
 
 Mathieu Méa ("I", "my", "me", "developer") originally developed this old version of the mobile application "MonTransit" ("this app").
 
-_The new version for the mobile application "MonTransit" is now developed by "MTransit Apps"._
+_The new version of the mobile application "MonTransit" is now developed by "MTransit Apps"._
 
 ## 1. Consent
 By downloading, installing and using this version of the mobile application "MonTransit", the user accepts the terms and conditions described of this Privacy Policy.
