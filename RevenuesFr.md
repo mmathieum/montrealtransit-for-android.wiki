@@ -98,7 +98,19 @@ Ce tableau montre *tous* les revenus générés par l'application.
 | Octobre-2017   |     CA$2.10     |      CA$28.72   |     CA$0.00   |    **CA$30.82** |
 | Novembre-2017  |     CA$0.00     |      CA$40.65   |     CA$0.00   |    **CA$40.65** |
 | Décembre-2017  |     CA$0.00     |      CA$45.11   |     CA$0.00   |    **CA$45.11** |
-| **TOTAL**      | **CA$536.76**   | **CA$4,987.74** |   **CA$5.22** | **CA$5,529.72** |
+| Janvier-2018   |     CA$0.00     |      CA$30.94   |     CA$0.00   |    **CA$30.94** |
+| Février-2018   |     CA$0.00     |      CA$36.07   |     CA$0.00   |    **CA$36.07** |
+| Mars-2018      |     CA$0.00     |      CA$73.12   |     CA$0.00   |    **CA$73.12** |
+| Avril-2018     |     CA$0.00     |      CA$88.99   |     CA$0.00   |    **CA$88.99** |
+| Mai-2018       |     CA$0.00     |      CA$98.80   |     CA$0.00   |    **CA$98.80** |
+| Juin-2018      |     CA$0.00     |      CA$86.90   |     CA$0.00   |    **CA$86.90** |
+| Juillet-2018   |     CA$0.00     |      CA$95.97   |     CA$0.00   |    **CA$95.97** |
+| Août-2018      |     CA$0.00     |      CA$75.21   |     CA$0.00   |    **CA$75.21** |
+| Septembre-2018 |     CA$0.00     |      CA$12.30   |     CA$0.00   |    **CA$12.30** |
+| Octobre-2018   |     CA$2.10     |       CA$3.43   |     CA$0.00   |     **CA$3.43** |
+| Novembre-2018  |     CA$0.00     |       CA$0.94   |     CA$0.00   |     **CA$0.94** |
+| Décembre-2018  |     CA$0.00     |       CA$0.03   |     CA$0.00   |     **CA$0.03** |
+| **TOTAL**      | **CA$536.76**   | **CA$5,590.44** |   **CA$5.22** | **CA$6,132.42** |
 
 
 _Les revenus de l'Android Market n'incluent pas les 30% de Google._
